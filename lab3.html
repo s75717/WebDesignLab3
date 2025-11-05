@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body style="font-family: Arial; margin: 0;">
+        <!-- Header Section -->
+        <div id="header" style="background-color: lightblue; padding: 20px; text-align: center;">
+            <h1>The Calculator Website </h1>
+            <span style="color: gray;">Calculator that only can calculate two number.</span>
+        </div>
+
+        <!-- Main Content -->
+         <div id="main content" style="background-color: lightcyan; padding: 20px; min-height: 480px; text-align: left;">
+        <div  id="content1">
+            <h3>Contact Form</h1>
+            <form action="">
+            <input type="text" name="name" placeholder="Enter your name: " required> <!-- name -->
+            <br>
+            <input type="email" name="email" placeholder="Enter your email:" required> <!-- email -->
+            <br>
+            <h3>Date</h1>
+            <input type="date" name="date" required>
+            <br>
+            <h3>Satisfication Level</h1>
+            <input type="range" name="range" min="0" max="10" step="1" value="0" oninput="output.value = this.value">
+            
+            <output id="output">0</output>
+            <br>
+            <br>
+            <input type="submit" value="Submit">
+            </form>
+        </div>
+        <div id="content2" >
+            <h3>Calculator</h1>
+            <form oninput="z.value=parseInt(x.value)+parseInt(y.value)"> <!-- the calculation-->
+            <input type="number" value="" id="x"> +
+            <input type="number" value="" id="y">
+             =
+            <output name="z" for="x y"></output><!-- the output-->
+            </form>
+        </div>
+        </div>
+
+        <!-- Footer Section -->
+        <div id="footer" style="background-color: lightgreen; text-align: left; padding: 10px;">
+            <p>Isyraf Aiman &copy</p>
+        </div>
+    </body>
+</html>
